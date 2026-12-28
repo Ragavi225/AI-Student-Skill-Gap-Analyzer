@@ -1,0 +1,5 @@
+Flask
+Werkzeug
+PyPDF2
+scikit-learn
+pandas
